@@ -1,2 +1,14 @@
-# clinic-whatsapp-bot-demo
-ديمو بوت واتساب بالعربي للعيادات: رد فوري على المرضى، حجز مواعيد، وتذكير تلقائي — مبني بأدوات مجانية 100% (WhatsApp Cloud API + n8n + Google Sheets)
+# Clinic WhatsApp Bot Demo 🦷🤖
+
+بوت واتساب للعيادات بالعربي: بيرد على المرضى فوراً، بيحجز المواعيد، وبيفتكرهم قبل ميعادهم.
+
+الفكرة باختصار: أي عيادة بتستقبل استفسارات على واتساب طول اليوم (الأسعار، المواعيد، العنوان). البوت بيرد في ثواني، بيحجز في جدول العيادة، وبيبعت reminder للمريض قبل ميعاده بـ ٢٤ ساعة عشان يقلل الـ no-shows. وكله مبني بأدوات مجانية 100%.
+
+📄 **المواصفات الكاملة** (سيناريو المحادثة + الـ tech stack + خطوات التنفيذ خطوة بخطوة):
+[docs/clinic-whatsapp-bot-demo.md](docs/clinic-whatsapp-bot-demo.md)
+
+## Stack
+- WhatsApp Cloud API (Meta) — مجاني
+- n8n — workflow engine مجاني (self-hosted)
+- Google Sheets — جدول المواعيد
+- Groq / Gemini free tier — الردود الذكية بالعربي
