@@ -7,6 +7,9 @@
 📄 **المواصفات الكاملة** (سيناريو المحادثة + الـ tech stack + خطوات التنفيذ خطوة بخطوة):
 [docs/clinic-whatsapp-bot-demo.md](docs/clinic-whatsapp-bot-demo.md)
 
+📄 **تمبلت الكروس فيت** 🏋️ (حجز الكلاسات + waitlist + check-in أسبوعي + تذكير تجديد الاشتراك):
+[docs/crossfit-whatsapp-bot-demo.md](docs/crossfit-whatsapp-bot-demo.md)
+
 ## Stack
 - WhatsApp Cloud API (Meta) — مجاني
 - n8n — workflow engine مجاني (self-hosted)
