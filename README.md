@@ -10,6 +10,9 @@
 📄 **تمبلت الكروس فيت** 🏋️ (حجز الكلاسات + waitlist + check-in أسبوعي + تذكير تجديد الاشتراك):
 [docs/crossfit-whatsapp-bot-demo.md](docs/crossfit-whatsapp-bot-demo.md)
 
+📄 **تمبلت المدرسين** 📚 (شات باسم المدرس متدرب على مذكرته بس: شرح في حدود المنهج + حل مسايل بالصورة + تقرير أسبوعي للمدرس):
+[docs/tutor-whatsapp-bot-demo.md](docs/tutor-whatsapp-bot-demo.md)
+
 ## Stack
 - WhatsApp Cloud API (Meta) — مجاني
 - n8n — workflow engine مجاني (self-hosted)
