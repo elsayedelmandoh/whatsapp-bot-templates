@@ -28,3 +28,9 @@
 - n8n — workflow engine مجاني (self-hosted)
 - Google Sheets — جدول المواعيد
 - Groq / Gemini free tier — الردود الذكية بالعربي
+
+## Author
+
+developed by
+
+* elsayed elmandoh - nlp/llm engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
