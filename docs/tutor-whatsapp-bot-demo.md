@@ -164,3 +164,11 @@
 - لما يتبني: نفس محرك n8n بتاع التمبلتين اللي قبله، بزيادة الـ RAG والـ vision.
 - بعدها: نسخ لمواد تانية (فيزياء، رياضة، لغات) بنفس المحرك — كل مادة = skin جديدة.
 - تطوير لاحق: quizzes أسبوعية من المذكرة، و leaderboard للطلبة الأكثر تفاعلاً، وتنبيه للمدرس لما طالب يسأل نفس السؤال كذا مرة.
+
+## Math-teacher variant (candidate, not built)
+
+For a maths teacher the bot has to show the working, not just the answer. One candidate local component is `oddadmix/Nawah-Math-Reasoning` (Ahmed Wasfy): 51.8M parameters, Apache-2.0, runs on CPU with no API call, and returns its reasoning trace as a think block before the answer.
+
+Limits taken from its model card: MSA only, no Egyptian dialect; 79.0% number agreement on GSM8K-ar but 40.4% on its synthetic maths set and 52.2% on relational questions; arithmetic is its main failure mode; one user message per call, so no conversation history; text only, so it cannot take a photo of a problem. The card itself warns against consequential use.
+
+So it can answer text questions, but it cannot replace the teacher's-notes grounding this spec depends on: photo questions still need OCR, and any answer needs checking against the teacher's own material before it reaches a student.
